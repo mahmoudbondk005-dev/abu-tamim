@@ -1,0 +1,66 @@
+{
+  "store": {
+    "name": "أبو تميم",
+    "whatsapp": "201007047916",
+    "currency": "ج.م"
+  },
+  "categories": [
+    { "id": "baqala", "name": "بقالة", "icon": "🌾" },
+    { "id": "dairy", "name": "ألبان وأجبان", "icon": "🧀" },
+    { "id": "drinks", "name": "مشروبات", "icon": "🥤" },
+    { "id": "cleaning", "name": "منظفات", "icon": "🧼" },
+    { "id": "produce", "name": "خضار وفاكهة", "icon": "🍅" },
+    { "id": "bakery", "name": "مخبوزات", "icon": "🥖" },
+    { "id": "cans", "name": "معلبات", "icon": "🥫" },
+    { "id": "frozen", "name": "مجمدات", "icon": "🧊" }
+  ],
+  "products": [
+    { "id": "p01", "name": "أرز مصري فاخر", "cat": "baqala", "price": 42, "unit": "كيلو", "icon": "🍚" },
+    { "id": "p02", "name": "مكرونة إسباجتي", "cat": "baqala", "price": 22, "unit": "400 جم", "icon": "🍝" },
+    { "id": "p03", "name": "زيت ذرة", "cat": "baqala", "price": 115, "unit": "1 لتر", "icon": "🫗" },
+    { "id": "p04", "name": "سكر ناعم", "cat": "baqala", "price": 38, "unit": "كيلو", "icon": "🧂" },
+    { "id": "p05", "name": "عدس أصفر", "cat": "baqala", "price": 45, "unit": "500 جم", "icon": "🫘" },
+
+    { "id": "p06", "name": "لبن كامل الدسم", "cat": "dairy", "price": 52, "unit": "1 لتر", "icon": "🥛" },
+    { "id": "p07", "name": "جبنة بيضاء دمياطي", "cat": "dairy", "price": 95, "unit": "500 جم", "icon": "🧀" },
+    { "id": "p08", "name": "جبنة رومي قديمة", "cat": "dairy", "price": 140, "unit": "250 جم", "icon": "🧈" },
+    { "id": "p09", "name": "زبادي طبيعي", "cat": "dairy", "price": 12, "unit": "علبة 170 جم", "icon": "🍶" },
+    { "id": "p10", "name": "بيض بلدي", "cat": "dairy", "price": 165, "unit": "طبق 30 بيضة", "icon": "🥚" },
+
+    { "id": "p11", "name": "كوكاكولا", "cat": "drinks", "price": 40, "unit": "1.5 لتر", "icon": "🥤" },
+    { "id": "p12", "name": "عصير مانجو", "cat": "drinks", "price": 35, "unit": "1 لتر", "icon": "🧃" },
+    { "id": "p13", "name": "مياه معدنية", "cat": "drinks", "price": 12, "unit": "1.5 لتر", "icon": "💧" },
+    { "id": "p14", "name": "شاي فتلة", "cat": "drinks", "price": 65, "unit": "100 فتلة", "icon": "🫖" },
+    { "id": "p15", "name": "نسكافيه جولد", "cat": "drinks", "price": 210, "unit": "100 جم", "icon": "☕" },
+
+    { "id": "p16", "name": "برسيل جل غسيل", "cat": "cleaning", "price": 235, "unit": "2.5 لتر", "icon": "🧴" },
+    { "id": "p17", "name": "سائل غسيل الأطباق", "cat": "cleaning", "price": 95, "unit": "900 مل", "icon": "🫧" },
+    { "id": "p18", "name": "كلور مطهر", "cat": "cleaning", "price": 35, "unit": "1 لتر", "icon": "🧽" },
+    { "id": "p19", "name": "معطر أرضيات", "cat": "cleaning", "price": 60, "unit": "1.5 لتر", "icon": "🌸" },
+    { "id": "p20", "name": "مناديل ورقية", "cat": "cleaning", "price": 45, "unit": "200 منديل", "icon": "🧻" },
+
+    { "id": "p21", "name": "طماطم", "cat": "produce", "price": 18, "unit": "كيلو", "icon": "🍅" },
+    { "id": "p22", "name": "بطاطس", "cat": "produce", "price": 22, "unit": "كيلو", "icon": "🥔" },
+    { "id": "p23", "name": "موز بلدي", "cat": "produce", "price": 35, "unit": "كيلو", "icon": "🍌" },
+    { "id": "p24", "name": "برتقال عصير", "cat": "produce", "price": 20, "unit": "كيلو", "icon": "🍊" },
+    { "id": "p25", "name": "خيار", "cat": "produce", "price": 15, "unit": "كيلو", "icon": "🥒" },
+
+    { "id": "p26", "name": "عيش بلدي", "cat": "bakery", "price": 12, "unit": "5 أرغفة", "icon": "🥙" },
+    { "id": "p27", "name": "عيش فينو", "cat": "bakery", "price": 15, "unit": "6 قطع", "icon": "🥖" },
+    { "id": "p28", "name": "توست أبيض", "cat": "bakery", "price": 45, "unit": "600 جم", "icon": "🍞" },
+    { "id": "p29", "name": "كرواسون شوكولاتة", "cat": "bakery", "price": 18, "unit": "قطعة", "icon": "🥐" },
+    { "id": "p30", "name": "كيك بالتمر", "cat": "bakery", "price": 60, "unit": "400 جم", "icon": "🍰" },
+
+    { "id": "p31", "name": "تونة قطع", "cat": "cans", "price": 70, "unit": "علبة 140 جم", "icon": "🐟" },
+    { "id": "p32", "name": "فول مدمس معلب", "cat": "cans", "price": 20, "unit": "علبة 400 جم", "icon": "🥫" },
+    { "id": "p33", "name": "صلصة طماطم", "cat": "cans", "price": 45, "unit": "علبة 320 جم", "icon": "🍅" },
+    { "id": "p34", "name": "ذرة حلوة معلبة", "cat": "cans", "price": 35, "unit": "علبة 400 جم", "icon": "🌽" },
+    { "id": "p35", "name": "مشروم معلب", "cat": "cans", "price": 55, "unit": "علبة 400 جم", "icon": "🍄" },
+
+    { "id": "p36", "name": "بطاطس شيبسي مجمدة", "cat": "frozen", "price": 85, "unit": "750 جم", "icon": "🍟" },
+    { "id": "p37", "name": "بانيه دجاج مجمد", "cat": "frozen", "price": 220, "unit": "كيلو", "icon": "🍗" },
+    { "id": "p38", "name": "بازلاء مجمدة", "cat": "frozen", "price": 40, "unit": "400 جم", "icon": "🌱" },
+    { "id": "p39", "name": "آيس كريم فانيليا", "cat": "frozen", "price": 120, "unit": "1 لتر", "icon": "🍨" },
+    { "id": "p40", "name": "جمبري مجمد مقشر", "cat": "frozen", "price": 260, "unit": "500 جم", "icon": "🦐" }
+  ]
+}
